@@ -1,0 +1,1 @@
+The application generates `shipping.sqlite3` here on first run. The database is excluded from version control. All data is fictional and generated with seed `20261103`; see `data_model.py` for complete provenance and schema. No external download or employer data is used.

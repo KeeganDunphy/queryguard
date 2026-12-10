@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 348" role="img" aria-labelledby="title description">
+<title id="title">Checks passed in the QueryGuard development suite</title>
+<desc id="description">Share of authored cases passed. Bars start at zero. Supported question correctness: 21/21. Unsupported / ambiguous abstention: 13/13. Database protection checks: 15/15. Wrong-answer mutations withheld: 6/6</desc>
+<rect width="820" height="348" rx="8" fill="#f6f4ee"/>
+<text x="24" y="32" fill="#203d35" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Checks passed in the QueryGuard development suite</text>
+<text x="24" y="54" fill="#56665e" font-family="Arial,sans-serif" font-size="13">Share of authored cases passed · shared zero-based scale</text>
+<text x="24" y="84" fill="#203d35" font-family="Arial,sans-serif" font-size="14">Supported question correctness</text>
+<text x="790" y="84" text-anchor="end" fill="#203d35" font-family="Arial,sans-serif" font-size="14">21/21</text>
+<rect x="24" y="94" width="766" height="12" fill="#e2e6dc"/>
+<rect x="24" y="94" width="766.0" height="12" fill="#203d35"/>
+<text x="24" y="146" fill="#203d35" font-family="Arial,sans-serif" font-size="14">Unsupported / ambiguous abstention</text>
+<text x="790" y="146" text-anchor="end" fill="#203d35" font-family="Arial,sans-serif" font-size="14">13/13</text>
+<rect x="24" y="156" width="766" height="12" fill="#e2e6dc"/>
+<rect x="24" y="156" width="766.0" height="12" fill="#203d35"/>
+<text x="24" y="208" fill="#203d35" font-family="Arial,sans-serif" font-size="14">Database protection checks</text>
+<text x="790" y="208" text-anchor="end" fill="#203d35" font-family="Arial,sans-serif" font-size="14">15/15</text>
+<rect x="24" y="218" width="766" height="12" fill="#e2e6dc"/>
+<rect x="24" y="218" width="766.0" height="12" fill="#203d35"/>
+<text x="24" y="270" fill="#203d35" font-family="Arial,sans-serif" font-size="14">Wrong-answer mutations withheld</text>
+<text x="790" y="270" text-anchor="end" fill="#203d35" font-family="Arial,sans-serif" font-size="14">6/6</text>
+<rect x="24" y="280" width="766" height="12" fill="#e2e6dc"/>
+<rect x="24" y="280" width="766.0" height="12" fill="#203d35"/>
+</svg>
